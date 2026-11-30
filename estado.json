@@ -1,5 +1,5 @@
 {
-  "tcl": true,
+  "tcl": false,
   "tiendas": [
     "ad.soicos.com",
     "ejemplo.cl",
